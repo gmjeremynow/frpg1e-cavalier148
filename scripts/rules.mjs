@@ -37,7 +37,7 @@ export const UA_XP = [0, 2501, 5001, 10001, 18501, 37001, 85001, 140001, 220001,
 /** The class definition for game.frpg1e.api.registerClass. mountedLevel is read from a world setting. */
 export function classDef(mountedLevel = () => true) {
   return {
-    label: "Cavalier (corrected, Dragon #148)", source: "Dragon #148", src: "Dragon #148",
+    label: "Cavalier (corrected)", source: "Dragon #148", src: "Dragon #148",
     hitDie: 10, firstDice: 1, maxHD: 10, afterHP: 3, matrix: "fighter", save: "fighter",
     fighterCon: true, exceptionalStr: true, nonProf: -3, cavalier: true,
     attacksPerRound: OTHER_ATTACKS,

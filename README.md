@@ -1,4 +1,4 @@
-# Corrected Cavalier (Dragon #148) for 1e FRPG, v0.2.0
+# Corrected Cavalier (Dragon #148) for 1e FRPG, v0.2.1
 
 An optional class module for the 1e FRPG system for Foundry VTT (system 0.34.0 or later). It adds a cavalier that is a subclass of the fighter: it keeps the Unearthed Arcana cavalier's weapons of choice, riding, fear immunity and lance bonuses, and drops the powers the article judged too strong. Turn the module on or off in Manage Modules.
 
